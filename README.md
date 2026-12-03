@@ -6,7 +6,9 @@
 This is used to contain functions relating to aerodynamic mathematics
 and classification.
 
-The goal of AeroFunctions is to …
+The goal of AeroFunctions is to help calculate dynamic pressure, lift
+force, drag force and steady flight conditions calculating stall
+speeds(the max lift before stall)
 
 ## Installation
 
