@@ -18,6 +18,5 @@
 #' @export
 Lift_force <- function(x,y,w,z){
   q = .5*x*(y^2)
-  L = w*q*z
-  paste0("The Lift Force generated from the provided variables is: ", L)
+  q*w*z
 }

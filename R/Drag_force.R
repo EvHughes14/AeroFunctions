@@ -17,6 +17,5 @@
 #' @export
 Drag_force <- function(x,y,w,z){
   q = .5*x*(y^2)
-  D = w*q*z
-  paste0("The drag force generated from the provided variables are: ", D)
+  q*w*z
 }

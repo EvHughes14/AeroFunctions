@@ -10,6 +10,5 @@
 #'
 #'@export
 dynamic_press<- function(x,y){
-   q = .5*x*(y^2)
-   paste0("The Dynamic pressure generated from the given variables is: ", q)
+   .5*x*(y^2)
 }
