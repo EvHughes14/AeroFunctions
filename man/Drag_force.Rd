@@ -23,6 +23,6 @@ w = area
 z = drag coefficient
 }
 \examples{
-drag_force(0.38, 50, 900,20)
+Drag_force(0.38, 50, 900,20)
 
 }
