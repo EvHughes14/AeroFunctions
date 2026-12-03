@@ -10,5 +10,5 @@
 #'
 #'@export
 dynamic_press<- function(x,y){
-  q = .5*x*(y^2)
+   .5*x*(y^2)
 }
