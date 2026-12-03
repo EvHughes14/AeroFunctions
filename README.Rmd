@@ -24,8 +24,7 @@ The goal of AeroFunctions is to ...
 You can install the development version of AeroFunctions from [GitHub](https://github.com/) with:
 
 ``` r
-# install.packages("pak")
-pak::pak("EvHughes14/AeroProject")
+# devtools::install_github("EvHughes14/AeroProject")
 ```
 
 ## Example
