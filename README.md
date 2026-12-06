@@ -29,3 +29,8 @@ library(AeroFunctions)
 dynamic_press(1000,5)
 #> [1] 12500
 ```
+
+\##AI Statement
+
+No AI was directly used, but Google was consulted to review certain
+topics such as aero formulas and how to properly integrate my github.
